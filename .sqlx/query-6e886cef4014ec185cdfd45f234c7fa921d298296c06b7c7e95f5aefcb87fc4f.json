@@ -1,0 +1,44 @@
+{
+  "db_name": "SQLite",
+  "query": "\n                SELECT name, safe_count, suspicious_count, last_updated,\n                    prior_port_counts as \"prior_port_counts: sqlx::types::Json<BTreeMap<String, i64>>\"\n                FROM ports\n            ",
+  "describe": {
+    "columns": [
+      {
+        "name": "name",
+        "ordinal": 0,
+        "type_info": "Text"
+      },
+      {
+        "name": "safe_count",
+        "ordinal": 1,
+        "type_info": "Integer"
+      },
+      {
+        "name": "suspicious_count",
+        "ordinal": 2,
+        "type_info": "Integer"
+      },
+      {
+        "name": "last_updated",
+        "ordinal": 3,
+        "type_info": "Datetime"
+      },
+      {
+        "name": "prior_port_counts: sqlx::types::Json<BTreeMap<String, i64>>",
+        "ordinal": 4,
+        "type_info": "Text"
+      }
+    ],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "6e886cef4014ec185cdfd45f234c7fa921d298296c06b7c7e95f5aefcb87fc4f"
+}

@@ -1,0 +1,6 @@
+{
+  "rust-analyzer.cargo.extraEnv": {
+    "DATABASE_URL": "sqlite://db.sqlite"
+  },
+  "git.ignoreLimitWarning": true
+}

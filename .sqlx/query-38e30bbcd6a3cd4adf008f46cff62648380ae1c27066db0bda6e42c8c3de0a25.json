@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO docking_events (ship_id, port_id, cargo_manifest, crew_count, arrival_time, previous_ports) VALUES ($1, $2, $3, $4, $5, $6)",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 6
+    },
+    "nullable": []
+  },
+  "hash": "38e30bbcd6a3cd4adf008f46cff62648380ae1c27066db0bda6e42c8c3de0a25"
+}

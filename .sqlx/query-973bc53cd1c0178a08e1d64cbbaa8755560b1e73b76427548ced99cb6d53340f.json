@@ -1,0 +1,56 @@
+{
+  "db_name": "SQLite",
+  "query": "\n                SELECT id, ship_id, port_id, crew_count, arrival_time,\n                    previous_ports as \"previous_ports: sqlx::types::Json<BTreeSet<String>>\",\n                    cargo_manifest as \"cargo_manifest: sqlx::types::Json<BTreeSet<String>>\"\n                FROM docking_events WHERE id = $1",
+  "describe": {
+    "columns": [
+      {
+        "name": "id",
+        "ordinal": 0,
+        "type_info": "Integer"
+      },
+      {
+        "name": "ship_id",
+        "ordinal": 1,
+        "type_info": "Text"
+      },
+      {
+        "name": "port_id",
+        "ordinal": 2,
+        "type_info": "Text"
+      },
+      {
+        "name": "crew_count",
+        "ordinal": 3,
+        "type_info": "Integer"
+      },
+      {
+        "name": "arrival_time",
+        "ordinal": 4,
+        "type_info": "Datetime"
+      },
+      {
+        "name": "previous_ports: sqlx::types::Json<BTreeSet<String>>",
+        "ordinal": 5,
+        "type_info": "Text"
+      },
+      {
+        "name": "cargo_manifest: sqlx::types::Json<BTreeSet<String>>",
+        "ordinal": 6,
+        "type_info": "Text"
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "973bc53cd1c0178a08e1d64cbbaa8755560b1e73b76427548ced99cb6d53340f"
+}

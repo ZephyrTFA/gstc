@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n                INSERT INTO ports (name, safe_count, suspicious_count, last_updated, prior_port_counts)\n                VALUES ($1, $2, $3, $4, $5)\n                ON CONFLICT (name) DO UPDATE SET\n                    safe_count = excluded.safe_count,\n                    suspicious_count = excluded.suspicious_count,\n                    last_updated = excluded.last_updated,\n                    prior_port_counts = excluded.prior_port_counts\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 5
+    },
+    "nullable": []
+  },
+  "hash": "f26842c7d5cb5630971c5a6f478211b1a7bea773662d301c02e37ba47a7a4523"
+}
